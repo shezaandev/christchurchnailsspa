@@ -1,0 +1,6 @@
+{
+  "name": "ChristChurch Nails & Spa",
+  "description": "A beautiful Pinterest-aesthetic boutique website for ChristChurch Nails & Spa, an elegant nail salon at 46 High Street, Christchurch, Dorset, UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

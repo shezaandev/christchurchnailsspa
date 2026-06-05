@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "DM Sans", sans-serif;
+  
+  --color-linen: #F7F4F0;
+  --color-espresso: #2B2320;
+  --color-rose: #C9897A;
+  --color-sage: #4A6358;
+  --color-cream: #FFFFFF;
+  --color-muted: #9B8C86;
+  --color-divider: #E8E2DC;
+
+  --animate-ticker-loop: ticker-loop 35s linear infinite;
+
+  @keyframes ticker-loop {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+}
+
+/* Custom visual utilities according to spec */
+.arched-frame {
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: linear-gradient(180deg, #EADED5 0%, #D8C7BC 100%);
+}
+
+/* Scroll behave smooth */
+html {
+  scroll-behavior: smooth;
+  background-color: #F7F4F0;
+  color: #2B2320;
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #F7F4F0;
+  color: #2B2320;
+}
+
+/* Subtle floral or dotted background overlay */
+.floral-dots-pattern {
+  background-image: radial-gradient(#C9897A 1.5px, transparent 1.5px), radial-gradient(#4A6358 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+  opacity: 0.08;
+}
+
+/* Additional clean styles */
+.text-stroke-rose {
+  -webkit-text-stroke: 1px #C9897A;
+  color: transparent;
+}
+
